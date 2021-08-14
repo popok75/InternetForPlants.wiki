@@ -18,7 +18,7 @@
 		
  2. Information visualization, exploration and analysis
 * [grafana](https://grafana.com/)
-* node red
+* [nodered](https://nodered.org/) : graphic programming ?
 * [thingspeak](https://thingspeak.com/): what limitations of free plan : time and amount of data ?
 * [mqtt](https://mqtt.org/)protocol
 

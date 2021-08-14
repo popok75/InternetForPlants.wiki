@@ -6,7 +6,8 @@
  
  2. brainstorming and prototyping
  * brainstorming rules (20min, no criticism, moderator+note taker+timekeeper)
- * paper (+video) prototyping		
+ * paper (+video) prototyping	
+ * mindmaps
 
 
 ## Smart Agriculture related works	
@@ -18,6 +19,8 @@
  2. Information visualization, exploration and analysis
 * grafana
 * node red
+* thinkspeak
+* MQTT protocol
 * robotics process modelisation	(?)	
 
  3. Robotics		

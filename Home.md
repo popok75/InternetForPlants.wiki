@@ -16,7 +16,7 @@
 * https://elixcolture.wordpress.com/2012/12/05/smart-agricolture/
 * https://www.libelium.com/libeliumworld/libeliums-new-smart-agriculture-xtreme-sensor-node-provides-maximum-accuracy-for-crop-monitoring/
 		
- 2. Information visualization, exploration and analysis
+ 2. Information visualization, exploration, analysis and statistical tests
 * [grafana](https://grafana.com/)
 * [nodered](https://nodered.org/) : graphic programming ?
 * [thingspeak](https://thingspeak.com/): for free limitation is : [4 channels, messages 3 million/year(~8 200/day)](https://thingspeak.com/prices/thingspeak_home), [no time limit](https://community.thingspeak.com/forum/thingspeak-api/how-long-the-data-are-saved/)
@@ -30,5 +30,13 @@
 * Mobile client - esp server - esp client with sensor (with limited power source)
 * Mobile client - esp server+Lora - esp Lora with sensors (with limited power source)
 * Mobile GSM - esp gsm (+lora) messages
+
+## Sensor types for agriculture
+* Temperature
+* Relative Humidity
+* Soil Moisture
+* rain mm
+* Wind strength
+* fruit/trunk size
 			
 			

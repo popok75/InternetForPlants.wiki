@@ -25,7 +25,7 @@
 
  3. Robotics (just for the knowledge)
 
-## User Interface Topologies
+## Network Topologies
 * simplest Mobile client - esp server with sensor
 * Mobile client - esp server - esp client with sensor (with limited power source)
 * Mobile client - esp server+Lora - esp Lora with sensors (with limited power source)

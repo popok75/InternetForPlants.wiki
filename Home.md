@@ -19,9 +19,16 @@
  2. Information visualization, exploration and analysis
 * [grafana](https://grafana.com/)
 * [nodered](https://nodered.org/) : graphic programming ?
-* [thingspeak](https://thingspeak.com/): what limitations of free plan : time and amount of data ?
+* [thingspeak](https://thingspeak.com/): for free limitation is : [4 channels, messages 3 million/year(~8 200/day)](https://thingspeak.com/prices/thingspeak_home), [no time limit](https://community.thingspeak.com/forum/thingspeak-api/how-long-the-data-are-saved/)
 * [mqtt](https://mqtt.org/) protocol
+* [AMQP](https://www.amqp.org/) brokerless p2p
 
- 3. Robotics		
+ 3. Robotics (just for the knowledge)
+
+## User Interface Topologies
+* simplest Mobile client - esp server with sensor
+* Mobile client - esp server - esp client with sensor (with limited power source)
+* Mobile client - esp server+Lora - esp Lora with sensors (with limited power source)
+* Mobile GSM - esp gsm (+lora) messages
 			
 			

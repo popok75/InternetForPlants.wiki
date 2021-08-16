@@ -20,6 +20,7 @@
 * [grafana](https://grafana.com/)
 * [nodered](https://nodered.org/) : graphic programming ?
 * [thingspeak](https://thingspeak.com/): for free limitation is : [4 channels, messages 3 million/year(~8 200/day)](https://thingspeak.com/prices/thingspeak_home), [no time limit](https://community.thingspeak.com/forum/thingspeak-api/how-long-the-data-are-saved/)
+  Statistical tests ? Zoomable charts ?
 * [mqtt](https://mqtt.org/) protocol
 * [AMQP](https://www.amqp.org/) brokerless p2p
 

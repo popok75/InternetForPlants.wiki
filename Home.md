@@ -39,5 +39,6 @@
 * rain mm
 * Wind strength
 * fruit/trunk size
+* web-based info : weather data and prediction
 			
 			

@@ -1,6 +1,15 @@
 # Welcome to the InternetForPlants wiki!
-
-## Co-design methods
+## Abstract
+## Introduction
+1. What is the problem s
+2. Why is it important
+3. How do we solve the problem
+4. How is it different from prior works
+5. What is the result
+## Prior/Related Works
+## Design Rationale
+## Implementation tools
+### Co-design methods
  1. critical incident		
  - https://www.openxcell.com/blog/critical-incident-technique/	
  
@@ -9,8 +18,7 @@
  * paper (+video) prototyping	
  * mindmaps
 
-
-## Smart Agriculture related works	
+### Smart Agriculture related works	
  1. Arduino based		
 * https://www.slideshare.net/RajPatel389/smart-farming-using-arduino-nirma-university
 * https://elixcolture.wordpress.com/2012/12/05/smart-agricolture/
@@ -26,13 +34,13 @@
 
  3. Robotics (just for the knowledge)
 
-## Network Topologies
+### Network Topologies
 * simplest Mobile client - esp server with sensor
 * Mobile client - esp server - esp client with sensor (with limited power source)
 * Mobile client - esp server+Lora - esp Lora with sensors (with limited power source)
 * Mobile GSM - esp gsm (+lora) messages
 
-## Sensor types for agriculture
+### Sensor types for agriculture
 * Temperature
 * Relative Humidity
 * Soil Moisture

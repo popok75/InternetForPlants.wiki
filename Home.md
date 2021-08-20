@@ -7,8 +7,12 @@
 4. How is it different from prior works
 5. What is the result
 ## Prior/Related Works
+ 1. Arduino based		
+* https://www.slideshare.net/RajPatel389/smart-farming-using-arduino-nirma-university
+* https://elixcolture.wordpress.com/2012/12/05/smart-agricolture/
+* https://www.libelium.com/libeliumworld/libeliums-new-smart-agriculture-xtreme-sensor-node-provides-maximum-accuracy-for-crop-monitoring/
 ## Design Rationale
-## Implementation tools
+## Design and Implementation tools
 ### Co-design methods
  1. critical incident		
  - https://www.openxcell.com/blog/critical-incident-technique/	
@@ -19,11 +23,6 @@
  * mindmaps
 
 ### Smart Agriculture related works	
- 1. Arduino based		
-* https://www.slideshare.net/RajPatel389/smart-farming-using-arduino-nirma-university
-* https://elixcolture.wordpress.com/2012/12/05/smart-agricolture/
-* https://www.libelium.com/libeliumworld/libeliums-new-smart-agriculture-xtreme-sensor-node-provides-maximum-accuracy-for-crop-monitoring/
-		
  2. Information visualization, exploration, analysis and statistical tests
 * [grafana](https://grafana.com/)
 * [nodered](https://nodered.org/) : graphic programming ?

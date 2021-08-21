@@ -42,7 +42,8 @@ The expected result is not only to help the farmers we are working with, but als
 * [mqtt](https://mqtt.org/) protocol
 * [AMQP](https://www.amqp.org/) brokerless p2p
 
- 2. Information visualization, exploration, analysis and statistical tests
+ 2. UI, Information visualization (exploration, analysis and statistical tests)
+* HTML + JavaSscript
 * [grafana](https://grafana.com/)
 * [thingspeak](https://thingspeak.com/): for free limitation is : [4 channels, messages 3 million/year(~8 200/day)](https://thingspeak.com/prices/thingspeak_home), [no time limit](https://community.thingspeak.com/forum/thingspeak-api/how-long-the-data-are-saved/)
   Statistical tests ? Zoomable charts ?

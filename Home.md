@@ -48,4 +48,9 @@
 * fruit/trunk size
 * web-based info : weather data and prediction
 			
-			
+## System design and implementation			
+* small demonstration system
+
+## Deployment, Result and Re-design
+
+## Conclusion

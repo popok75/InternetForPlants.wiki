@@ -1,7 +1,7 @@
 # Welcome to the InternetForPlants wiki!
 ## Abstract
-Farmers world wide are left behind in the digitalisation of economy, despite the potential benefit of this technology for them.
-This stem partly from their technological "illetiracy" and partly by existing technology tools disconnected with their real needs.
+Farmers world wide are left behind in the digitalisation of economy, despite the potential benefit of this technology in agricultural production.
+This stem partly from their difficulty to use technological tools and partly by the disconnection of existing tools with their real needs.
 In this project, farmers are in the heart of the design process, and their needs take precedence over technological tools.
 We aim to adapt simple technology to this needs to produce a great benefit with little cost. 
 More specifically, we focus on using Arduino-based controllers to enhance the information available to farmers, their ability to take advantage of it through information visualisation and exploration, and providing them with simple automation to perform essential tasks saving them both labor and productivity loss.

@@ -31,6 +31,7 @@ The expected result is not only to help the farmers we are working with, but als
  * brainstorming rules (20min, no criticism, moderator+note taker+timekeeper)
  * paper (+video) prototyping	
  * mindmaps
+ * designers method : design 5 solutions, confront and keep one, repeat three times
 
 3. Iterative process
 * Agile methods

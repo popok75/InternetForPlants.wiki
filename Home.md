@@ -13,8 +13,9 @@ The expected result is not only to help the farmers we are working with, but als
 2. Why is it important
 3. How do we solve the problem in this project
 4. How is it different from prior works
-5. What is the result
-
+5. What is the (expected) result
+## Internet-of-Things for non-agricultural professionals 
+* https://www.youtube.com/watch?v=GP-KCKofx8A
 ## Smart Agriculture and Prior/Related Works
  1. Arduino based		
 * https://www.slideshare.net/RajPatel389/smart-farming-using-arduino-nirma-university

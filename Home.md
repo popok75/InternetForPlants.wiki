@@ -29,7 +29,7 @@ The expected result is not only to help the farmers we are working with, but als
 
  1. critical incident		
  - https://www.openxcell.com/blog/critical-incident-technique/	
- - Information Lens Example Information Lens Example - Critical Incident technique Critical Incident technique (From Mackay masterclass 2000)
+ - Critical Incident technique :Information Lens Example Information Lens Example  (From Mackay masterclass 2000)
    - Can you think of a time in the past week when you looked for an old message? Describe what you did to find it.
    - Can you think of a time in the past week when you needed technical information? Describe what you did to find it.
    - Can you think of a time in the past week when your lens rules did not work as you expected them to? 

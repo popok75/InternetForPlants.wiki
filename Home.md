@@ -25,11 +25,11 @@ The expected result is not only to help the farmers we are working with, but als
 ## Design Rationale
 ## Design and Implementation tools
 ### Co-design methods
-* Wendy E.Mackay : [master class 2000](https://www.lri.fr/~mackay/pdffiles/MasterClass2000.pdf) & [CHI tutorial 2000](https://www.lri.fr/~mackay/pdffiles/CHI00.Tutorial.pdf)
+* Wendy E.Mackay : [master class 2000](https://www.lri.fr/~mackay/pdffiles/MasterClass2000.pdf) & [CHI tutorial 2000](https://www.lri.fr/~mackay/pdffiles/CHI00.Tutorial.pdf), [video protyping](https://www.lri.fr/~mackay/pdffiles/CHI88.VideoPrototyping.pdf), [prototyping software](https://www.lri.fr/~mackay/pdffiles/Prototype.chapter.pdf)
 
  1. critical incident		
  - https://www.openxcell.com/blog/critical-incident-technique/	
- - From Mackay 2000 : 
+ - From Mackay masterclass 2000 : 
    - Information Lens Example Information Lens Example - Critical Incident technique Critical Incident technique
      - Can you think of a time in the past week when you looked for an old message? Describe what you did to find it.
      - Can you think of a time in the past week when you needed technical information? Describe what you did to find it.
